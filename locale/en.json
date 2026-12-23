@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Telegram line status",
+    "description": "Sidebar-foot widget showing whether the Telegram line is alive: Bot API reachability, latency, bot identity and bridge chat count."
+  }
+}
